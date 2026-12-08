@@ -3,12 +3,12 @@ project:
   title:        " 4-1 Multiplexer"      # Project title
   author:       "emmanuel arum"      # Your name
   discord:      "earumee"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "A combinational 4-to-1 multiplexer that uses one select line to route one of its four data inputs to a single output"  # One line description of what your project does
-  language:     "Verilog" # other examples include Verilog, Amaranth, VHDL, etc
+  description:  "A combinational 4-to-1 multiplexer"  # One line description of what your project does
+  language:     "verilog" # other examples include Verilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
   # How many tiles your design occupies? A single tile is about 167x108 uM.
-  tiles: "1x1"          # Valid values for analog projects: 1x2, 2x2
+  tiles: "2x2"          # Valid values for analog projects: 1x2, 2x2
 
   # How many analog pins does your project use?
   analog_pins: 0        # Valid values: 0 to 6
