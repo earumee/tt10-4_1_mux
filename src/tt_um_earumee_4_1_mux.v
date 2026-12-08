@@ -5,7 +5,7 @@
 
 `default_nettype none
 
-module tt_um_earumee_4_1_mux (
+module tt_um_earumee_4_1_mux(
     input  wire [7:0] ui_in,    // Dedicated inputs
     output wire [7:0] uo_out,   // Dedicated outputs
     input  wire [7:0] uio_in,   // IOs: Input path
@@ -19,8 +19,8 @@ module tt_um_earumee_4_1_mux (
     wire I1 = ui_in[1];
     wire I2 = ui_in[2];
     wire I3 = ui_in[3];
-    wire S0 = ui_in[4];
-    wire S1 = ui_in[5];
+    wire S1 = ui_in[4];
+    wire S0 = ui_in[5];
 
     wire Y = S1 ? (S0 ? I3 : I2) : (S0 ? I1 : I0);
 
