@@ -23,7 +23,7 @@ Y = S1'·S0'·I0 + S1'·S0·I1 + S1·S0'·I2 + S1·S0·I3
 ## How to test
 
 To test the design, set the select lines S1 and S0 to each of the four combinations (00, 01, 10 and 11). For each combination, set the data inputs I0 to I3 and check that the output Y matches the input chosen by the select lines. A good way to do this is to drive only the selected input high and keep the others low, so Y should be 1. Then drive the selected input low and the others high, so Y should be 0. This confirms that the output follows only the selected input and ignores the rest. Check your results against the 4-to-1 mux truth table below
-S1	S0	Selected input	  Y
+S1	|S0	|Selected input	  |Y
 0	  0	      I0	          I0
 0	  1	      I1	          I1
 1	  0	      I2	          I2
